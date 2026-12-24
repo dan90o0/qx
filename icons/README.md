@@ -2,19 +2,17 @@
 
 | Group | Icon |
 | --- | --- |
-| Video-备用 | `muacloud.png` |
-| Video-自建 | `altare.png` |
-| VideoFast | `videofast.png` |
+| Video-备用 | `muacloud.svg` |
+| Video-自建 | `altare.svg` |
+| VideoFast | `videofast.svg` |
 
 Usage in Quantumult X `[policy]`:
 
 ```text
-img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/muacloud.png
-img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/altare.png
-img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/videofast.png
+img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/muacloud.svg
+img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/altare.svg
+img-url=https://raw.githubusercontent.com/dan90o0/qx/main/icons/videofast.svg
 ```
 
-PNG files are rendered from the SVG sources in this folder by the
-`render-icons` GitHub Actions workflow. The Muacloud and Altare marks
-come from their official websites and remain the property of their
-respective owners.
+The Muacloud and Altare marks come from their official websites and
+remain the property of their respective owners.
